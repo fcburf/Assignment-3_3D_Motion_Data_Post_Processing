@@ -92,6 +92,13 @@ S = prs.slides
 for i in (1, 2, 3, 4):
     clear_instructions(S[i])
 
+for sh in S[0].shapes:
+    if sh.has_text_frame and sh.text_frame.text.strip() == "Assignment 02":
+        runs = sh.text_frame.paragraphs[0].runs
+        runs[0].text = "Assignment 03"
+        for r in runs[1:]:
+            r.text = ""
+
 s = S[1]
 pic(s, "fig0_video_frames.png", 0.5, 1.5, w=6.1)
 text(s, 0.5, 3.45, 6.1, 4.0, [
