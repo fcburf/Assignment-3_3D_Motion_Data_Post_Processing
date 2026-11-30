@@ -1,0 +1,6 @@
+,raw,provided,ours
+"Jitter (mean |accel|, m/s^2)",48.36,54.347,19.763
+Bone length CV (%),13.444,13.52,0.0
+Foot below ground (% frames),,0.0,0.0
+Foot joints clamped to 0 (% frames),,20.082,0.0
+Hip vertical jitter (m/s^2),0.097,18.412,7.34

@@ -1,0 +1,23 @@
+{
+  "raw": {
+    "Jitter (mean |accel|, m/s^2)": 48.35970778656393,
+    "Bone length CV (%)": 13.443616833477108,
+    "Foot below ground (% frames)": null,
+    "Foot joints clamped to 0 (% frames)": null,
+    "Hip vertical jitter (m/s^2)": 0.09721583773859663
+  },
+  "provided": {
+    "Jitter (mean |accel|, m/s^2)": 54.34686170610278,
+    "Bone length CV (%)": 13.52011661227085,
+    "Foot below ground (% frames)": 0.0,
+    "Foot joints clamped to 0 (% frames)": 20.081967213114755,
+    "Hip vertical jitter (m/s^2)": 18.411970945554856
+  },
+  "ours": {
+    "Jitter (mean |accel|, m/s^2)": 19.762925966772237,
+    "Bone length CV (%)": 1.0614460099059416e-06,
+    "Foot below ground (% frames)": 0.0,
+    "Foot joints clamped to 0 (% frames)": 0.0,
+    "Hip vertical jitter (m/s^2)": 7.340123219871582
+  }
+}

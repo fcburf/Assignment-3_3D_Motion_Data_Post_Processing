@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+
+data/raw_videos/*.mp4
+data/backup_*/
+
+scripts/p2_create_dataset.py
+scripts/p3_train_mlp.py
+scripts/p4_predict.py
+scripts/ex2_mnist.py
